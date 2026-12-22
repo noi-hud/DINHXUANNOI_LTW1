@@ -10,7 +10,6 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST" || !isset($_POST["id"])) {
 $id = (int)$_POST["id"];
 $studentDAO = new StudentDAO();
 
-// Kiểm tra sinh viên có tồn tại không
 if ($id <= 0 || $studentDAO->getById($id) == null) {
     header("Location: student_index.php?error=" . urlencode("Không tìm thấy sinh viên cần xóa!"));
     exit;

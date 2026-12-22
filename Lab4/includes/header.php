@@ -10,7 +10,7 @@
 <body>
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-        <a class="navbar-brand" href="student_index.php">Quản lý sinh viên</a>
+        <a class="navbar-brand fs-3 fw-bold" href="student_index.php">Quản lý sinh viên</a>
         <ul class="navbar-nav">
             <li class="nav-item"><a class="nav-link" href="student_index.php">Danh sách</a></li>
             <li class="nav-item"><a class="nav-link" href="student_add.php">Thêm sinh viên</a></li>
