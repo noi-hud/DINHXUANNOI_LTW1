@@ -14,7 +14,6 @@ try {
     if ($keyword === "") {
         $stmt = $conn->query("SELECT * FROM students ORDER BY id");
     } else {
-        // Named parameter :kw  (Positional sẽ là LIKE ? rồi execute(["%$keyword%"]))
         $stmt = $conn->prepare("SELECT * FROM students WHERE fullname LIKE :kw ORDER BY id");
         $stmt->execute([":kw" => "%" . $keyword . "%"]);
     }

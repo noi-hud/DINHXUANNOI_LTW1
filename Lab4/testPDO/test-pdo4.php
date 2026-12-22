@@ -2,7 +2,7 @@
 require_once __DIR__ . "/../config/models/student.php";
 
 $keyword = trim($_GET["keyword"] ?? "");
-$action  = $_GET["action"] ?? "";      // add | edit
+$action  = $_GET["action"] ?? "";      
 $msg = "";
 $type = "success";
 $students = [];

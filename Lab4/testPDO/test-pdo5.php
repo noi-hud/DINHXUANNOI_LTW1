@@ -1,5 +1,5 @@
 <?php
-$server = "localhost\\SQLEXPRESS";   // hoặc "localhost,1433"
+$server = "localhost\\SQLEXPRESS";   
 $database = "student_db";
 $username = "sa";
 $password = "mat_khau_cua_ban";
