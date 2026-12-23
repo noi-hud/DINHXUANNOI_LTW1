@@ -39,7 +39,7 @@ class StudentDAOPDO
 
     public function search(string $keyword): array
     {
-        $stmt = $this->conn->prepare("SELECT * FROM students WHERE fullname LIKE :kw ORDER BY id DESC");
+        $stmt = $this->conn->prepare("SELECT * FROM students WHERE fullname LIKE :kw ORDER BY id ASC");
         $stmt->execute([":kw" => "%" . $keyword . "%"]);
         $students = [];
         while ($row = $stmt->fetch(PDO::FETCH_ASSOC)) {

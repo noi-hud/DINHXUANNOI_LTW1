@@ -24,7 +24,7 @@ class StudentDAO
 
     public function getAll()
     {
-        $sql = "SELECT * FROM students ORDER BY id DESC";
+        $sql = "SELECT * FROM students ORDER BY id ASC";
         $result = $this->conn->query($sql);
         $students = [];
         while ($row = $result->fetch_assoc()) {
