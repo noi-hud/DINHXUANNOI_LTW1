@@ -1,10 +1,10 @@
 <?php
-// ===== Mảng menu =====
+
 $menus = ["Trang chủ", "Sản phẩm", "Thương hiệu", "Báo giá", "Liên hệ"];
 
-// ===== Mảng nhiều chiều: sản phẩm (ít nhất 8) =====
+
 $products = [
-    ["name" => "Gạo ST25 túi 5kg",          "price" => 185000],
+    ["name" => "Bia Heriken 1 thùng 24 lon","price" => 350000],
     ["name" => "Dầu ăn Simply chai 2 lít",  "price" => 89000],
     ["name" => "Sữa tươi Vinamilk 1 lít",   "price" => 34500],
     ["name" => "Mì Hảo Hảo thùng 30 gói",   "price" => 112000],
@@ -14,10 +14,9 @@ $products = [
     ["name" => "Trứng gà vỉ 10 quả",        "price" => 36000],
 ];
 
-// ===== Mảng thương hiệu (ít nhất 6) =====
+
 $brands = ["Vinamilk", "Masan", "Unilever", "P&G", "Nestlé", "Acecook"];
 
-// ===== Dữ liệu cho Form báo giá =====
 $categories = ["Thực phẩm khô", "Đồ uống", "Gia dụng", "Sữa và bánh kẹo", "Hàng tươi sống"];
 $methods    = ["Email", "Điện thoại", "Zalo"];
 ?>
@@ -27,10 +26,10 @@ $methods    = ["Email", "Điện thoại", "Zalo"];
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>eMarket - Siêu thị tiện lợi</title>
+    <title>NOIMarket - Siêu thị tiện lợi</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
-        /* ===== CSS thuần ===== */
+
         body {
             background: #f5f9f5;
         }
@@ -114,7 +113,7 @@ $methods    = ["Email", "Điện thoại", "Zalo"];
         </div>
     </nav>
 
-    <!-- ===== 2. Banner ===== -->
+
     <section class="banner">
         <div class="container">
             <div class="row align-items-center g-4">
@@ -135,7 +134,6 @@ $methods    = ["Email", "Điện thoại", "Zalo"];
         <h2 class="text-center text-success mb-2">Sản phẩm nổi bật</h2>
         <p class="text-center text-muted mb-4">Hiện có <strong><?= count($products) ?></strong> sản phẩm</p>
 
-        <!-- Điện thoại: 1 cột | Tablet (md): 2 cột | Máy tính (lg): 4 cột -->
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
             <?php foreach ($products as $product) { ?>
                 <div class="col">
@@ -155,7 +153,7 @@ $methods    = ["Email", "Điện thoại", "Zalo"];
         </div>
     </section>
 
-    <!-- ===== 4. Thương hiệu nổi bật ===== -->
+
     <section class="container my-5">
         <h2 class="text-center text-success mb-4">Thương hiệu nổi bật</h2>
         <div class="row g-3">
@@ -226,7 +224,7 @@ $methods    = ["Email", "Điện thoại", "Zalo"];
                 </div>
                 <div class="col-md-6">
                     <h5>Liên hệ</h5>
-                    <p class="mb-1">Địa chỉ: 123 Đường ố, TP. Buôn Ma Thuột, Đắk Lắk</p>
+                    <p class="mb-1">Địa chỉ: 123 Đường Số, TP. Buôn Ma Thuột, Đắk Lắk</p>
                     <p class="mb-1">Điện thoại: 0941291665</p>
                     <p class="mb-0">Email: lienhe@emarket.vn</p>
                 </div>

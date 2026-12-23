@@ -73,7 +73,7 @@ $showForm = ($action === "add") || ($action === "edit" && $edit);
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Quản lý sinh viên (PDO)</title>
+    <title>Quản lý sinh viên </title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
